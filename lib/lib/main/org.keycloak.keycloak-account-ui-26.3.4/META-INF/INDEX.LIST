@@ -1,0 +1,15 @@
+JarIndex-Version: 1.0
+
+keycloak-account-ui-26.3.4.jar
+META-INF
+META-INF/maven
+META-INF/maven/org.keycloak
+META-INF/maven/org.keycloak/keycloak-account-ui
+theme
+theme/keycloak.v3
+theme/keycloak.v3/account
+theme/keycloak.v3/account/messages
+theme/keycloak.v3/account/resources
+theme/keycloak.v3/account/resources/.vite
+theme/keycloak.v3/account/resources/assets
+
