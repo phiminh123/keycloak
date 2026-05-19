@@ -81,13 +81,13 @@ do
     shift
 done
 
-if [ -z "$JAVA" ]; then
-    if [ -n "$JAVA_HOME" ]; then
-        JAVA="$JAVA_HOME/bin/java"
-    else
-        JAVA="java"
-    fi
-fi
+#if [ -z "$JAVA" ]; then
+    #if [ -n "$JAVA_HOME" ]; then
+        JAVA="/usr/lib/jvm/java-17-openjdk-amd64/bin/java"
+    #else
+        #JAVA="java"
+    #fi
+#fi
 
 #
 # Specify options to pass to the Java VM.
